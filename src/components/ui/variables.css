@@ -1,0 +1,96 @@
+/**
+ * TGStore UI Kit - CSS Variables
+ * Единые отступы и стили для всех экранов
+ */
+
+:root {
+  /* Spacing Scale (4px base) */
+  --tg-spacing-0: 0;
+  --tg-spacing-1: 4px;
+  --tg-spacing-2: 8px;
+  --tg-spacing-3: 12px;
+  --tg-spacing-4: 16px;
+  --tg-spacing-5: 20px;
+  --tg-spacing-6: 24px;
+  --tg-spacing-8: 32px;
+  --tg-spacing-10: 40px;
+  --tg-spacing-12: 48px;
+
+  /* Border Radius */
+  --tg-radius-sm: 6px;
+  --tg-radius-md: 8px;
+  --tg-radius-lg: 12px;
+  --tg-radius-xl: 16px;
+  --tg-radius-full: 9999px;
+
+  /* Shadows */
+  --tg-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --tg-shadow-md: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --tg-shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+  --tg-shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.2);
+
+  /* Typography */
+  --tg-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --tg-font-size-xs: 11px;
+  --tg-font-size-sm: 13px;
+  --tg-font-size-md: 15px;
+  --tg-font-size-lg: 17px;
+  --tg-font-size-xl: 20px;
+  --tg-font-size-2xl: 24px;
+
+  --tg-font-weight-normal: 400;
+  --tg-font-weight-medium: 500;
+  --tg-font-weight-semibold: 600;
+  --tg-font-weight-bold: 700;
+
+  --tg-line-height-tight: 1.2;
+  --tg-line-height-normal: 1.5;
+  --tg-line-height-relaxed: 1.75;
+
+  /* Z-Index Scale */
+  --tg-z-dropdown: 100;
+  --tg-z-sticky: 200;
+  --tg-z-fixed: 300;
+  --tg-z-modal-backdrop: 400;
+  --tg-z-modal: 500;
+  --tg-z-popover: 600;
+  --tg-z-tooltip: 700;
+
+  /* Transitions */
+  --tg-transition-fast: 150ms ease;
+  --tg-transition-normal: 200ms ease;
+  --tg-transition-slow: 300ms ease;
+
+  /* Layout */
+  --tg-header-height: 56px;
+  --tg-bottom-bar-height: 68px;
+  --tg-page-padding: var(--tg-spacing-4);
+  --tg-content-max-width: 1200px;
+
+  /* Grid */
+  --tg-grid-gap: var(--tg-spacing-3);
+  --tg-grid-columns: 2;
+
+  /* Safe Areas (Telegram WebApp) */
+  --tg-viewport-height: 100vh;
+  --tg-viewport-stable-height: 100vh;
+  --tg-safe-area-top: env(safe-area-inset-top, 0px);
+  --tg-safe-area-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Bottom Navigation */
+  --tg-nav-height: 0px;
+}
+
+/* Desktop breakpoint */
+@media (min-width: 640px) {
+  :root {
+    --tg-grid-columns: 3;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --tg-grid-columns: 4;
+    --tg-grid-gap: var(--tg-spacing-4);
+  }
+}
